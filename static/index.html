@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pracovní knížka pilotního žáka SPL</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <div class="page-shell">
+    <header class="hero">
+      <div>
+        <p class="eyebrow">SPL Letový Přehled</p>
+        <h1>Pracovní knížka pilotního žáka SPL</h1>
+        <p class="hero-copy">Hlavní souhrn bere číslo úkolu ze sloupce Druh letu a čas ze sloupce S instr. Přesně podle tabulky tak uvidíte počet letů na úkol, celkový čas na úkol a celkový nálet.</p>
+      </div>
+    </header>
+
+    <main class="layout">
+      <section class="panel form-panel">
+        <div class="panel-header">
+          <h2>Nový Let</h2>
+          <p>Vyplňte datum, typ, imatrikulaci, Druh letu a S instr.</p>
+        </div>
+
+        <form id="entry-form" class="entry-form">
+          <label>
+            Datum
+            <input type="date" name="date" required>
+            <small id="date-weekday" class="date-weekday">Den: -</small>
+          </label>
+          <label>
+            Typ letu
+            <input type="text" name="flightType" placeholder="L-13">
+          </label>
+          <label>
+            Imatrikulace
+            <input type="text" name="registration" placeholder="OK-8802">
+          </label>
+          <label>
+            Druh letu - číslo úkolu
+            <input type="text" name="taskNumber" placeholder="1" required>
+          </label>
+          <details>
+            <summary>Přehled úloh</summary>
+            <ul class="task-list">
+              <li>1 - Seznamovací let</li>
+              <li>2 - Přímočarý let a zatáčky</li>
+              <li>3 - Mezní letové režimy</li>
+              <li>4 - Okruhy</li>
+              <li>5 - Opravy vadných přistání</li>
+              <li>6 - Vymezený prostor, mimořádné případy za letu</li>
+              <li>7 - Pokročilá pilotáž</li>
+              <li>8 - Přezkoušení před samostatným letem</li>
+              <li>9 - Samostatný let pro zdokonalení pilotáže</li>
+              <li>10 - Termika, vlna, navigační let</li>
+              <li>PZK - Pilotní zkouška</li>
+            </ul>
+          </details>
+          <label>
+            S instr. - čas letu
+            <input type="text" name="duration" placeholder="0:19" required>
+          </label>
+          <button type="submit">Přidat Let</button>
+        </form>
+
+        <p id="form-message" class="form-message"></p>
+      </section>
+
+      <section class="stats-grid" id="stats-grid"></section>
+
+      <section class="panel summary-panel">
+        <div class="panel-header">
+          <h2>Souhrn Podle Úlohy</h2>
+          <p>Počet letů, celkový čas v úloze a celkově nalétaný čas.</p>
+        </div>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Úloha</th>
+                <th>Počet letů</th>
+                <th>Doporučený počet letů</th>
+                <th>Celkový čas v úloze</th>
+                <th>Celkově nalétaný čas</th>
+              </tr>
+            </thead>
+            <tbody id="task-summary-body"></tbody>
+          </table>
+        </div>
+      </section>
+
+      <section class="panel entries-panel">
+        <div class="panel-header">
+          <h2>Jednotlivé Lety</h2>
+          <p>Řádky z pracovních záznamů se sloupcem Druh letu a S instr.</p>
+        </div>
+        <div class="entries-filter-row">
+          <label for="task-filter">Filtrovat úlohu:</label>
+          <select id="task-filter" name="taskFilter">
+            <option value="ALL">Všechny úlohy</option>
+          </select>
+        </div>
+        <div class="table-wrap">
+          <table class="entries-table">
+            <thead>
+              <tr>
+                <th>Datum</th>
+                <th>Typ</th>
+                <th>Imatrikulace</th>
+                <th>Druh letu</th>
+                <th>S instr.</th>
+                <th>Součet úlohy k datu</th>
+                <th>Součet celkem k datu</th>
+              </tr>
+            </thead>
+            <tbody id="entries-body"></tbody>
+          </table>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <script src="/app.js"></script>
+</body>
+</html>

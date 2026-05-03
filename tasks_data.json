@@ -1,0 +1,405 @@
+{
+  "entries": [
+    {
+      "id": "2024-05-01-1",
+      "date": "01.05.2024",
+      "flightType": "L-13",
+      "registration": "OK-8802",
+      "taskNumber": "1",
+      "durationMinutes": 19
+    },
+    {
+      "id": "2024-05-04-1",
+      "date": "04.05.2024",
+      "flightType": "L-23",
+      "registration": "OK-2377",
+      "taskNumber": "2",
+      "durationMinutes": 38
+    },
+    {
+      "id": "2024-05-11-1",
+      "date": "11.05.2024",
+      "flightType": "L-13",
+      "registration": "OK-8802",
+      "taskNumber": "2",
+      "durationMinutes": 18
+    },
+    {
+      "id": "2024-05-11-2",
+      "date": "11.05.2024",
+      "flightType": "L-13",
+      "registration": "OK-8802",
+      "taskNumber": "2",
+      "durationMinutes": 21
+    },
+    {
+      "id": "2024-05-25-1",
+      "date": "25.05.2024",
+      "flightType": "L-13",
+      "registration": "OK-8802",
+      "taskNumber": "4",
+      "durationMinutes": 4
+    },
+    {
+      "id": "2024-05-25-2",
+      "date": "25.05.2024",
+      "flightType": "L-23",
+      "registration": "OK-4214",
+      "taskNumber": "2",
+      "durationMinutes": 19
+    },
+    {
+      "id": "2024-07-19-1",
+      "date": "19.07.2024",
+      "flightType": "L-13",
+      "registration": "OK-8802",
+      "taskNumber": "3",
+      "durationMinutes": 64
+    },
+    {
+      "id": "2024-07-20-1",
+      "date": "20.07.2024",
+      "flightType": "L-23",
+      "registration": "OK-4214",
+      "taskNumber": "3",
+      "durationMinutes": 19
+    },
+    {
+      "id": "2024-07-20-2",
+      "date": "20.07.2024",
+      "flightType": "L-13",
+      "registration": "OK-8802",
+      "taskNumber": "3",
+      "durationMinutes": 23
+    },
+    {
+      "id": "2024-07-27-1",
+      "date": "27.07.2024",
+      "flightType": "L-13",
+      "registration": "OK-8802",
+      "taskNumber": "4",
+      "durationMinutes": 6
+    },
+    {
+      "id": "2024-07-27-2",
+      "date": "27.07.2024",
+      "flightType": "L-13",
+      "registration": "OK-8802",
+      "taskNumber": "4",
+      "durationMinutes": 7
+    },
+    {
+      "id": "2024-07-27-3",
+      "date": "27.07.2024",
+      "flightType": "L-13",
+      "registration": "OK-8802",
+      "taskNumber": "4",
+      "durationMinutes": 8
+    },
+    {
+      "id": "2024-08-10-1",
+      "date": "10.08.2024",
+      "flightType": "L-13",
+      "registration": "OK-8802",
+      "taskNumber": "4",
+      "durationMinutes": 8
+    },
+    {
+      "id": "2024-08-10-2",
+      "date": "10.08.2024",
+      "flightType": "L-13",
+      "registration": "OK-8802",
+      "taskNumber": "4",
+      "durationMinutes": 8
+    },
+    {
+      "id": "2024-08-15-1",
+      "date": "15.08.2024",
+      "flightType": "L-13",
+      "registration": "OK-8802",
+      "taskNumber": "4",
+      "durationMinutes": 8
+    },
+    {
+      "id": "2024-08-24-1",
+      "date": "24.08.2024",
+      "flightType": "L-13",
+      "registration": "OK-8802",
+      "taskNumber": "4",
+      "durationMinutes": 8
+    },
+    {
+      "id": "2024-08-24-2",
+      "date": "24.08.2024",
+      "flightType": "L-23",
+      "registration": "OK-4214",
+      "taskNumber": "4",
+      "durationMinutes": 8
+    },
+    {
+      "id": "2024-08-31-1",
+      "date": "31.08.2024",
+      "flightType": "L-13",
+      "registration": "OK-8802",
+      "taskNumber": "4",
+      "durationMinutes": 16
+    },
+    {
+      "id": "2024-08-31-2",
+      "date": "31.08.2024",
+      "flightType": "L-13",
+      "registration": "OK-8802",
+      "taskNumber": "4",
+      "durationMinutes": 8
+    },
+    {
+      "id": "2024-08-31-3",
+      "date": "31.08.2024",
+      "flightType": "L-13",
+      "registration": "OK-8802",
+      "taskNumber": "4",
+      "durationMinutes": 8
+    },
+    {
+      "id": "2025-04-19-1",
+      "date": "19.04.2025",
+      "flightType": "L-13",
+      "registration": "OK-8802",
+      "taskNumber": "4",
+      "durationMinutes": 6
+    },
+    {
+      "id": "2025-04-19-2",
+      "date": "19.04.2025",
+      "flightType": "L-13",
+      "registration": "OK-8802",
+      "taskNumber": "4",
+      "durationMinutes": 5
+    },
+    {
+      "id": "2025-04-19-3",
+      "date": "19.04.2025",
+      "flightType": "L-13",
+      "registration": "OK-8802",
+      "taskNumber": "4",
+      "durationMinutes": 9
+    },
+    {
+      "id": "2025-04-19-4",
+      "date": "19.04.2025",
+      "flightType": "L-13",
+      "registration": "OK-8802",
+      "taskNumber": "4",
+      "durationMinutes": 9
+    },
+    {
+      "id": "2025-05-01-1",
+      "date": "01.05.2025",
+      "flightType": "L-23",
+      "registration": "OK-4214",
+      "taskNumber": "4",
+      "durationMinutes": 23
+    },
+    {
+      "id": "2025-05-01-2",
+      "date": "01.05.2025",
+      "flightType": "L-13",
+      "registration": "OK-8802",
+      "taskNumber": "3",
+      "durationMinutes": 33
+    },
+    {
+      "id": "2025-05-02-1",
+      "date": "02.05.2025",
+      "flightType": "L-13",
+      "registration": "OK-8802",
+      "taskNumber": "4",
+      "durationMinutes": 8
+    },
+    {
+      "id": "2025-05-02-2",
+      "date": "02.05.2025",
+      "flightType": "L-13",
+      "registration": "OK-8802",
+      "taskNumber": "4",
+      "durationMinutes": 4
+    },
+    {
+      "id": "2025-05-02-3",
+      "date": "02.05.2025",
+      "flightType": "L-13",
+      "registration": "OK-8802",
+      "taskNumber": "4",
+      "durationMinutes": 4
+    },
+    {
+      "id": "2025-07-05-1",
+      "date": "05.07.2025",
+      "flightType": "L-23",
+      "registration": "OK-4214",
+      "taskNumber": "4",
+      "durationMinutes": 7
+    },
+    {
+      "id": "2025-07-13-1",
+      "date": "13.07.2025",
+      "flightType": "L-13",
+      "registration": "OK-8802",
+      "taskNumber": "4",
+      "durationMinutes": 5
+    },
+    {
+      "id": "2025-07-13-2",
+      "date": "13.07.2025",
+      "flightType": "L-13",
+      "registration": "OK-8802",
+      "taskNumber": "4",
+      "durationMinutes": 8
+    },
+    {
+      "id": "2025-07-13-3",
+      "date": "13.07.2025",
+      "flightType": "L-13",
+      "registration": "OK-8802",
+      "taskNumber": "4",
+      "durationMinutes": 7
+    },
+    {
+      "id": "2025-07-13-4",
+      "date": "13.07.2025",
+      "flightType": "L-13",
+      "registration": "OK-8802",
+      "taskNumber": "4",
+      "durationMinutes": 8
+    },
+    {
+      "id": "2025-07-19-1",
+      "date": "19.07.2025",
+      "flightType": "L-23",
+      "registration": "OK-4214",
+      "taskNumber": "4",
+      "durationMinutes": 9
+    },
+    {
+      "id": "2025-07-26-1",
+      "date": "26.07.2025",
+      "flightType": "L-23",
+      "registration": "OK-4214",
+      "taskNumber": "4",
+      "durationMinutes": 6
+    },
+    {
+      "id": "2025-07-26-2",
+      "date": "26.07.2025",
+      "flightType": "L-23",
+      "registration": "OK-4214",
+      "taskNumber": "4",
+      "durationMinutes": 6
+    },
+    {
+      "id": "2025-08-02-1",
+      "date": "02.08.2025",
+      "flightType": "L-13",
+      "registration": "OK-8802",
+      "taskNumber": "4",
+      "durationMinutes": 16
+    },
+    {
+      "id": "2025-08-02-2",
+      "date": "02.08.2025",
+      "flightType": "L-13",
+      "registration": "OK-8802",
+      "taskNumber": "4",
+      "durationMinutes": 6
+    },
+    {
+      "id": "2025-08-02-3",
+      "date": "02.08.2025",
+      "flightType": "L-13",
+      "registration": "OK-8802",
+      "taskNumber": "4",
+      "durationMinutes": 5
+    },
+    {
+      "id": "2025-08-02-4",
+      "date": "02.08.2025",
+      "flightType": "L-13",
+      "registration": "OK-8802",
+      "taskNumber": "4",
+      "durationMinutes": 8
+    },
+    {
+      "id": "2025-08-07-1",
+      "date": "07.08.2025",
+      "flightType": "L-13",
+      "registration": "OK-8802",
+      "taskNumber": "5",
+      "durationMinutes": 8
+    },
+    {
+      "id": "2025-08-07-2",
+      "date": "07.08.2025",
+      "flightType": "L-13",
+      "registration": "OK-8802",
+      "taskNumber": "5",
+      "durationMinutes": 8
+    },
+    {
+      "id": "2025-08-10-1",
+      "date": "10.08.2025",
+      "flightType": "L-13",
+      "registration": "OK-8802",
+      "taskNumber": "5",
+      "durationMinutes": 6
+    },
+    {
+      "id": "2025-08-10-2",
+      "date": "10.08.2025",
+      "flightType": "L-13",
+      "registration": "OK-8802",
+      "taskNumber": "5",
+      "durationMinutes": 6
+    },
+    {
+      "id": "2025-08-10-3",
+      "date": "10.08.2025",
+      "flightType": "L-13",
+      "registration": "OK-8802",
+      "taskNumber": "5",
+      "durationMinutes": 8
+    },
+    {
+      "id": "2025-08-10-4",
+      "date": "10.08.2025",
+      "flightType": "L-13",
+      "registration": "OK-8802",
+      "taskNumber": "5",
+      "durationMinutes": 8
+    },
+    {
+      "id": "2025-08-20-1",
+      "date": "20.08.2025",
+      "flightType": "L-13",
+      "registration": "OK-8802",
+      "taskNumber": "4",
+      "durationMinutes": 49
+    },
+    {
+      "id": "2025-08-20-2",
+      "date": "20.08.2025",
+      "flightType": "L-13",
+      "registration": "OK-8802",
+      "taskNumber": "4",
+      "durationMinutes": 79
+    },
+    {
+      "id": "2025-09-02-1",
+      "date": "02.09.2025",
+      "flightType": "L-13",
+      "registration": "OK-8802",
+      "taskNumber": "5",
+      "durationMinutes": 8
+    }
+  ],
+  "updatedAt": "2026-05-01T06:05:00"
+}
